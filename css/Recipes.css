@@ -1,0 +1,235 @@
+/* Import cozy fall harvest Google Fonts for headings and body text */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;700&display=swap');
+
+/* Reset default browser margins and padding for consistent sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background-color: #f7ebd9; /* Light warm tan / harvest wheat */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill-opacity='0.14'%3E%3C!-- Maple Leaf (Pumpkin Orange) --%3E%3Cpath fill='%23d96b27' d='M30 10l4 10 10-3-5 9 9 5-10 3 2 10-8-6v12h-4V38l-8 6 2-10-10-3 9-5-5-9 10 3z'/%3E%3C!-- Oak Leaf (Cinnamon Brown) --%3E%3Cpath fill='%237c2d12' d='M88 22c-3 0-5 3-4 6-4-1-7 2-5 6-4 0-6 4-3 7-3 2-2 6 2 7v8h3v-8c4-1 5-5 2-7 3-3 1-7-3-7 2-4-1-7-5-6 1-3-1-6-4-6z' transform='rotate(25 88 40)'/%3E%3C!-- Simple Leaf (Goldenrod) --%3E%3Cpath fill='%23c88a1e' d='M35 78c10-6 22 0 24 12-12 2-20-4-24-12zm0 0l-5 6'/%3E%3C!-- Maple Leaf (Roasted Brown) --%3E%3Cpath fill='%238c4a27' d='M90 75l3 8 8-2-4 7 7 4-8 2 1 8-6-5v9h-3v-9l-6 5 1-8-8-2 7-4-4-7 8 2z' transform='rotate(-20 90 90)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 140px 140px;
+  color: #4a2c18; /* Rich harvest brown */
+  font-family: 'Nunito', sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px 30px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+/* Position the header title bar at the top of the vertical stack */
+header {
+  order: 1;
+  width: 100%;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.75rem;
+  color: #7c2d12; /* Spiced cinnamon brown */
+  background-color: #f2dcc0; /* Light brown / toasted oat */
+  border: 2px solid #d96b27; /* Warm pumpkin orange */
+  border-radius: 14px;
+  padding: 12px 26px;
+  display: inline-block;
+  box-shadow: 0 3px 8px rgba(74, 44, 24, 0.12);
+}
+
+/* Use Flexbox to arrange the navigation buttons in a centered row beneath the header */
+nav {
+  order: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Style each navigation link as a cozy autumn button */
+nav a {
+  text-decoration: none;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 0.95rem;
+  color: #fff8ef;
+  background-color: #d96b27; /* Warm harvest orange */
+  border: 2px solid #8c4a27; /* Light roasted brown */
+  border-radius: 10px;
+  padding: 10px 16px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 3px 0 #8c4a27;
+}
+
+nav a:hover {
+  background-color: #b85318;
+  transform: translateY(-2px);
+}
+
+/* Stack every element inside the article straight up and down in a single vertical line */
+article {
+  order: 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background-color: #f2dfc4; /* Soft light brown card background */
+  border: 3px solid #9c6644; /* Warm light brown border */
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 10px 24px rgba(74, 44, 24, 0.14);
+}
+
+/* Style the recipe photo at the top of the vertical stack */
+article img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 24px;
+  border: 4px solid #9c6644; /* Light brown frame */
+  box-shadow: 0 8px 18px rgba(74, 44, 24, 0.2);
+  background-color: #e6ccb2;
+  margin-bottom: 20px;
+}
+
+/* Style the recipe title and subtitle beneath the image */
+#heading {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.95rem;
+  color: #7c2d12;
+  text-align: center;
+  margin-bottom: 4px;
+}
+#description {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #7f5539; /* Light harvest brown */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Style the Prep Time, Cook Time, and Servings lines as a full-width rounded orange box */
+article > p {
+  width: 100%;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.1rem;
+  color: #7c2d12;
+  background-color: #f9cfa0; /* Warm autumn orange tint */
+  border-left: 3px solid #d96b27;
+  border-right: 3px solid #d96b27;
+  padding: 6px 22px;
+  text-align: center;
+}
+#preptime {
+  width: 100%;
+  background-color: #e6ccb2; /* Light brown box fill */
+  border: 3px solid #9c6644; /* Light brown border */
+  border-radius: 20px;
+  padding: 18px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(74, 44, 24, 0.08);
+  text-align: center
+}
+/* Round the top corners of the Prep Time box */
+article > h3 + p {
+  border-top: 3px solid #d96b27;
+  border-radius: 20px 20px 0 0;
+  padding-top: 16px;
+}
+
+/* Round the bottom corners of the Servings box and add spacing below it */
+article > p + p + p {
+  border-bottom: 3px solid #d96b27;
+  border-radius: 0 0 20px 20px;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+}
+
+/* Put a light brown box around the Ingredients, Instructions, and Nutrition sections */
+#ingredients,
+#instructions,
+#nutrition {
+  width: 100%;
+  background-color: #e6ccb2; /* Light brown box fill */
+  border: 3px solid #9c6644; /* Light brown border */
+  border-radius: 20px;
+  padding: 18px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(74, 44, 24, 0.08);
+}
+
+#nutrition {
+  margin-bottom: 0;
+}
+
+/* Style the headings inside each light brown recipe box */
+#ingredients h3,
+#instructions h3,
+#nutrition h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.4rem;
+  color: #7c2d12;
+  border-bottom: 2px solid #9c6644;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+/* Style the bulleted and numbered lists inside each recipe box */
+#ingredients ul,
+#instructions ol,
+#nutrition ul {
+  padding-left: 22px;
+  line-height: 1.65;
+  color: #4a2c18;
+  font-weight: 500;
+}
+
+article li {
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed #b08968;
+}
+
+article li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+article li::marker {
+  color: #8c4a27;
+  font-weight: 700;
+}
+/* Style a semantic <footer> element at the bottom of the vertical stack */
+footer {
+  order: 4;
+  width: 100%;
+  text-align: center;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 0.95rem;
+  color: #7c2d12;
+  background-color: #f2dcc0;
+  border: 2px solid #d96b27;
+  border-radius: 14px;
+  padding: 14px 20px;
+  box-shadow: 0 3px 8px rgba(74, 44, 24, 0.12);
+}
+
+footer a {
+  color: #d96b27;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #7c2d12;
+  text-decoration: underline;
+}
